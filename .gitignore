@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 .env
+# Reporte de pruebas (se genera con npm run test:cov)
+coverage
